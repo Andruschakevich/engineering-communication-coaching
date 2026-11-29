@@ -1,37 +1,37 @@
-# Curriculum
+# Учебная программа
 
-The eight-session curriculum is the learning path for the Engineering Communication Coaching Program. Each session combines reflection, a focused concept, realistic practice, feedback, and a small real-world experiment.
+Восемь модулей — базовый путь программы коучинга по инженерной коммуникации. Каждая встреча сочетает рефлексию, одну ключевую концепцию, реалистичную практику, обратную связь и небольшой эксперимент в рабочей среде.
 
-> **Coach navigation:** For preparation and the full engagement lifecycle, start with the [main README](../README.md). For delivery instructions, use the [Facilitator Guide](../facilitator-guide/README.md).
+> **Навигация для коуча:** подготовку и полный цикл взаимодействия см. в [главном README](../README.md). Инструкции по проведению встреч — в [руководстве для ведущего](../facilitator-guide/README.md).
 
-## Session map
+## Карта модулей
 
-| # | Session | Learning focus | Curriculum | Facilitator guide | Homework |
+| № | Модуль | Фокус обучения | Материал | Руководство ведущего | Домашнее задание |
 |---|---|---|---|---|---|
-| 1 | Self-awareness & communication assessment | Recognize patterns, strengths, triggers, and development priorities | [Open](session-01-self-awareness.md) | [Guide](../facilitator-guide/session-01-self-awareness.md) | [Communication diary](../homework/02-communication-diary.md) |
-| 2 | Respectful communication & emotional intelligence | Communicate directly and respectfully, especially under pressure | [Open](session-02-respectful-communication.md) | [Guide](../facilitator-guide/session-02-respectful-communication.md) | [Practice](../homework/03-respectful-communication.md) |
-| 3 | Active listening & constructive feedback | Listen to understand; give and receive feedback productively | [Open](session-03-active-listening.md) | [Guide](../facilitator-guide/session-03-active-listening.md) | [Practice](../homework/04-active-listening-feedback.md) |
-| 4 | Structured communication | Make messages clear, concise, and audience-appropriate | [Open](session-04-structured-communication.md) | [Guide](../facilitator-guide/session-04-structured-communication.md) | [Practice](../homework/05-structured-communication.md) |
-| 5 | Public speaking & presentations | Structure and deliver presentations; handle questions | [Open](session-05-public-speaking.md) | [Guide](../facilitator-guide/session-05-public-speaking.md) | [Practice](../homework/06-presentation-practice.md) |
-| 6 | Conflict resolution & influencing | Navigate disagreement, de-escalate conflict, and influence decisions | [Open](session-06-conflict-resolution.md) | [Guide](../facilitator-guide/session-06-conflict-resolution.md) | [Practice](../homework/07-conflict-resolution.md) |
-| 7 | Leadership communication & professional presence | Facilitate collaboration and influence without authority | [Open](session-07-leadership-communication.md) | [Guide](../facilitator-guide/session-07-leadership-communication.md) | [Practice](../homework/08-leadership-communication.md) |
-| 8 | Review & 90-day development plan | Evaluate progress and sustain behavior change | [Open](session-08-review-and-development-plan.md) | [Guide](../facilitator-guide/session-08-review-and-development-plan.md) | [Plan](../homework/09-90-day-development-plan.md) |
+| 1 | Осознанность и оценка коммуникации | Замечать закономерности, сильные стороны, триггеры и приоритеты развития | [Открыть](session-01-self-awareness.md) | [Руководство](../facilitator-guide/session-01-self-awareness.md) | [Дневник коммуникации](../homework/02-communication-diary.md) |
+| 2 | Уважительная коммуникация и эмоциональный интеллект | Общаться прямо и уважительно, особенно под давлением | [Открыть](session-02-respectful-communication.md) | [Руководство](../facilitator-guide/session-02-respectful-communication.md) | [Практика](../homework/03-respectful-communication.md) |
+| 3 | Активное слушание и конструктивная обратная связь | Слушать, чтобы понять; продуктивно давать и получать обратную связь | [Открыть](session-03-active-listening.md) | [Руководство](../facilitator-guide/session-03-active-listening.md) | [Практика](../homework/04-active-listening-feedback.md) |
+| 4 | Структурированная коммуникация | Ясно, кратко и с учётом аудитории формулировать сообщения | [Открыть](session-04-structured-communication.md) | [Руководство](../facilitator-guide/session-04-structured-communication.md) | [Практика](../homework/05-structured-communication.md) |
+| 5 | Публичные выступления и презентации | Структурировать и проводить презентации, отвечать на вопросы | [Открыть](session-05-public-speaking.md) | [Руководство](../facilitator-guide/session-05-public-speaking.md) | [Практика](../homework/06-presentation-practice.md) |
+| 6 | Разрешение конфликтов и влияние | Работать с разногласиями, снижать напряжение и влиять на решения | [Открыть](session-06-conflict-resolution.md) | [Руководство](../facilitator-guide/session-06-conflict-resolution.md) | [Практика](../homework/07-conflict-resolution.md) |
+| 7 | Лидерская коммуникация и профессиональное присутствие | Помогать сотрудничеству и влиять без формальных полномочий | [Открыть](session-07-leadership-communication.md) | [Руководство](../facilitator-guide/session-07-leadership-communication.md) | [Практика](../homework/08-leadership-communication.md) |
+| 8 | Итоги и план развития на 90 дней | Оценить прогресс и поддерживать изменения поведения | [Открыть](session-08-review-and-development-plan.md) | [Руководство](../facilitator-guide/session-08-review-and-development-plan.md) | [План](../homework/09-90-day-development-plan.md) |
 
-## How to use the curriculum
+## Как использовать программу
 
-1. Start from the participant's agreed development goals and current needs.
-2. Follow the reference sequence, but adapt emphasis and pacing where useful.
-3. Keep theory concise; spend more time on practice and reflection.
-4. Use examples that are realistic but sanitized and appropriate to share.
-5. End every session with one observable behavior experiment.
-6. Review progress around session 4 and after session 8.
-7. Assign only the Must do items by default; offer Nice to do extensions when useful and realistic.
+1. Начните с согласованных с участником целей и актуальных потребностей.
+2. Используйте стандартную последовательность как ориентир, а не обязательный порядок. Меняйте темы местами, когда приоритеты участника, своевременность практики или появившаяся рабочая возможность делают это полезным. Обсудите логику с участником, зафиксируйте индивидуальный порядок, сохраните нумерацию и содержание модулей и назначьте перенесённые темы на последующие встречи.
+3. Сокращайте теорию; отдавайте больше времени практике и рефлексии.
+4. Используйте реалистичные, обезличенные и уместные для обсуждения примеры.
+5. Завершайте каждую встречу одним наблюдаемым поведенческим экспериментом.
+6. Пересматривайте прогресс примерно после четвёртого и восьмого модулей.
+7. По умолчанию назначайте только обязательную часть заданий; дополнительные пункты предлагайте, когда они полезны и реалистичны.
 
-## Related resources
+## Связанные материалы
 
-- [Homework Library](../homework/README.md) — all assignments with Must do and Nice to do tracks.
-- [Facilitator Guide](../facilitator-guide/README.md)
-- [Practice Exercises](../exercises/README.md)
-- [Session Agenda Template](../templates/session-agenda.md)
-- [Weekly Progress Tracker](../pilot-toolkit/weekly-progress-tracker.md)
-- [Program Overview](../PROGRAM_OVERVIEW.md)
+- [Библиотека домашних заданий](../homework/README.md) — все задания с обязательной и дополнительной частями.
+- [Руководство ведущего](../facilitator-guide/README.md)
+- [Практические упражнения](../exercises/README.md)
+- [Шаблон повестки встречи](../templates/session-agenda.md)
+- [Еженедельный трекер прогресса](../pilot-toolkit/weekly-progress-tracker.md)
+- [Обзор программы](../PROGRAM_OVERVIEW.md)
