@@ -1,32 +1,33 @@
-# Program Overview
+# Обзор программы
 
-## Mission
-Develop observable communication behaviors that help engineering professionals collaborate effectively, handle disagreement, explain ideas, and build trust.
+## Назначение
+Развивать наблюдаемые коммуникативные навыки, которые помогают инженерным специалистам эффективно сотрудничать, разбирать разногласия, объяснять идеи и укреплять доверие.
 
-## Audience
-Senior individual contributors, SDETs, tech leads, and engineers preparing for broader influence. The program can be used proactively or to address specific development needs.
+## Для кого
+Для старших индивидуальных специалистов, SDET, технических лидов и инженеров, которые готовятся к более широкому влиянию. Программа подходит как для профилактического развития, так и для работы с конкретными потребностями.
 
-## Outcomes
-Participants learn to recognize communication impact, communicate respectfully, listen actively, give and receive feedback, structure technical explanations, present ideas, resolve disagreement, facilitate decisions, and sustain a personal development plan.
+## Результаты
+Участники учатся замечать влияние своей коммуникации, общаться уважительно, активно слушать, давать и получать обратную связь, структурировать технические объяснения, выступать, разрешать разногласия, помогать принимать решения и поддерживать личный план развития.
 
-## Format
-- Eight sessions, normally weekly; 60–75 minutes each.
-- One practical assignment between sessions.
-- Baseline, midpoint, endline, and optional 30–90-day follow-up.
-- Adapt pace and sequence to the participant; eight weeks is not a guarantee of complete transformation.
+## Формат
+- Восемь встреч, обычно раз в неделю; по 60–75 минут.
+- Одно практическое задание между встречами.
+- Начальная, промежуточная и итоговая оценка, а также необязательная проверка через 30–90 дней.
+- Темп и порядок встреч адаптируются под участника. Восемь недель не гарантируют полного преобразования навыков.
+- Последовательность модулей — рекомендуемый путь, а не обязательная линейная программа. Коуч может и должен менять порядок тем, когда приоритеты участника, актуальные рабочие ситуации или возможность применить навык делают другой порядок полезнее. Обсудите причину переноса с участником, зафиксируйте его индивидуальный путь, сохраните нумерацию и содержание стандартной программы и запланируйте отложенные темы на более поздние встречи.
 
-## Standard 75-minute session
-| Segment | Time | Purpose |
+## Стандартная встреча на 75 минут
+| Блок | Время | Цель |
 |---|---:|---|
-| Check-in | 10 min | Recent situations and reflection |
-| Homework review | 10 min | What was tried and what happened |
-| Concept / model | 15 min | One focused principle |
-| Practice | 25 min | Roleplay, rewrite, presentation, or simulation |
-| Feedback / reflection | 10 min | Strength and improvement |
-| Commitment | 5 min | One action before next session |
+| Вступление | 10 мин | Недавние ситуации и рефлексия |
+| Разбор домашнего задания | 10 мин | Что участник попробовал и что произошло |
+| Концепция или модель | 15 мин | Один конкретный принцип |
+| Практика | 25 мин | Ролевая игра, переписывание, презентация или симуляция |
+| Обратная связь и рефлексия | 10 мин | Сильная сторона и направление улучшения |
+| Договорённость | 5 мин | Одно действие до следующей встречи |
 
-## Working agreement
-Align goals, roles, time commitment, homework expectations, confidentiality boundaries, manager updates, and review dates before starting.
+## Рабочее соглашение
+До начала программы согласовать цели, роли, временные затраты, ожидания по домашней работе, границы конфиденциальности, обновления для менеджера и даты пересмотра.
 
-## Success
-Success means observable, sustained improvement against agreed goals—not merely completing sessions or achieving a high self-rating. Durable behavior change requires continued practice.
+## Признаки успеха
+Успех — это наблюдаемое и устойчивое улучшение по согласованным целям, а не только завершение встреч или высокая самооценка. Для устойчивого изменения поведения нужна дальнейшая практика.
